@@ -1,0 +1,9 @@
+[tool.uv.workspace]
+members = [
+    "shared",
+    "agents/indexer",
+    "agents/graph_query",
+    "agents/code_analyst",
+    "agents/orchestrator",
+    "gateway",
+]
